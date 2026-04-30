@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RootNamespace>UserManagementAPI</RootNamespace>
+    <AssemblyName>UserManagementAPI</AssemblyName>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- Swagger/OpenAPI for testing endpoints in the browser -->
+    <PackageReference Include="Swashbuckle.AspNetCore" Version="6.5.0" />
+    <!-- Data annotations for model validation -->
+    <PackageReference Include="System.ComponentModel.Annotations" Version="5.0.0" />
+  </ItemGroup>
+
+</Project>
